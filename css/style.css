@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 .boton {
   display: inline-block;
   padding: 10px 20px;
@@ -28,3 +29,17 @@ table {
 table, th, td {
   border: 1px solid #000000;
 }
+=======
+.boton {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.boton:hover {
+  background-color: #0056b3;
+}   
+>>>>>>> Stashed changes
