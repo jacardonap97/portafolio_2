@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 .boton {
   display: inline-block;
   padding: 10px 20px;
@@ -11,35 +10,3 @@
 .boton:hover {
   background-color: #0056b3;
 }   
-
-td {
-  text-align: center;
-}
-
-th {
-  padding: 8px;
-}
-
-table {
-  margin-top: 50px;
-  width: 100%;
-  border-collapse: collapse;
-}
-
-table, th, td {
-  border: 1px solid #000000;
-}
-=======
-.boton {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #007bff;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-}
-
-.boton:hover {
-  background-color: #0056b3;
-}   
->>>>>>> Stashed changes
